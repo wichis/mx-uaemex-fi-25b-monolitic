@@ -6,7 +6,8 @@
 </head>
 <body>
     <h1>Welcome to Our Website!</h1>
+    <p>This is our web application to "Calcular nomina".</p>
+    <div th:if="${error}" style="color: red;" th:text="${error}"></div>
 
-    <h2 th:text="${mensajeDeSaludoAttr}"></h2>
 </body>
 </html>

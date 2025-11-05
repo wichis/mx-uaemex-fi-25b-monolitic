@@ -12,10 +12,10 @@ public class HelloWorldController {
     @Autowired
     private SaludoService saludoService;
 
-    @GetMapping("hello" )
+    @GetMapping("public-page" )
     public String hello() {
 
-        return "hello";
+        return "public-page";
     }
 
     @GetMapping("welcome")

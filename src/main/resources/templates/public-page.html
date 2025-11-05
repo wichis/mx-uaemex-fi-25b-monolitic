@@ -5,6 +5,9 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
 </head>
 <body>
-<p th:text="|Hello world!|" />
+<h1 th:text="|Welcome!|" />
+<p>This is our web application to "Calcular nomina"<a th:href="@{/login}"> LOGIN</a></p>
+<div th:if="${error}" style="color: red;" th:text="${error}"></div>
+
 </body>
 </html>
